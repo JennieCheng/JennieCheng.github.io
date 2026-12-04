@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>experience | Jin Cheng</title>
+  <meta name="description" content="Industry experience, teaching, and academic service.">
+  <meta name="author" content="Jin Cheng">
+  <meta name="google-site-verification" content="PO5cdHXoMtWnnGw6HLlIc66i7eqwM6q0U9PVBli4V8s">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiM3NjUzYTYiLz48dGV4dCB4PSIzMiIgeT0iNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI5IiBmaWxsPSIjZmZmIj5KQzwvdGV4dD48L3N2Zz4K" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Jin Cheng — about">Jin Cheng</a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html">about</a>
+          <a href="research.html">research</a>
+          <a href="experience.html" aria-current="page">experience</a>
+          <a href="honors.html">honors</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <header class="page-header">
+      <h1>experience</h1>
+    </header>
+    <div class="page-content">
+      <section class="experience-section" aria-labelledby="industry">
+        <h2 id="industry">industry</h2>
+        <article>
+          <div class="entry-heading">
+            <h3>Networking R&amp;D Engineer (Intern)</h3>
+            <p class="date">Apr. 2020 – Nov. 2020</p>
+          </div>
+          <p class="entry-subtitle">ByteDance · Video Cloud Division</p>
+          <div class="entry-description">
+            <p>Explored networking mechanisms for peer-to-peer communication and content delivery in cloud-scale video systems through protocol analysis and experimental validation.</p>
+            <p>Developed a Go-based hybrid P2P/CDN experimental environment for scalable, modular network testing, which was later adopted in real systems.</p>
+          </div>
+        </article>
+      </section>
+      <section class="experience-section" aria-labelledby="teaching">
+        <h2 id="teaching">teaching</h2>
+        <article>
+          <div class="entry-heading">
+            <h3>Teaching Assistant</h3>
+            <p class="date">2023 – 2024</p>
+          </div>
+          <ul class="course-list">
+            <li><div><strong>EIE3280</strong> Networks: Technology, Economics and Society</div><span class="date">Spring 2023 &amp; Fall 2023</span></li>
+            <li><div><strong>ECE4010</strong> Machine Intelligence and Applications</div><span class="date">Spring 2024</span></li>
+            <li><div><strong>MAT2040</strong> Linear Algebra</div><span class="date">Summer 2023 &amp; Summer 2024</span></li>
+          </ul>
+        </article>
+      </section>
+      <section class="experience-section" aria-labelledby="academic-service">
+        <h2 id="academic-service">academic service</h2>
+        <dl class="service-list">
+          <dt>Session Chair</dt><dd>WWW 2026</dd>
+          <dt>Program Committee Member</dt><dd>WSDM 2027; ICDM 2026</dd>
+          <dt>Reviewer</dt><dd>WWW 2027; INFOCOM 2027; IEEE Transactions on Mobile Computing; IEEE Network Magazine; IEEE Internet of Things Journal</dd>
+        </dl>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Copyright 2026 Jin Cheng. Last updated: <time datetime="2026-12">December 2026</time>.</p>
+    </div>
+  </footer>
+  <script>
+    document.documentElement.classList.add('js');
+
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.site-nav');
+
+    if (menuButton && navigation) {
+      const closeMenu = () => {
+        menuButton.setAttribute('aria-expanded', 'false');
+        navigation.classList.remove('is-open');
+        menuButton.textContent = 'menu';
+      };
+
+      menuButton.addEventListener('click', () => {
+        const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+        menuButton.setAttribute('aria-expanded', String(!isOpen));
+        navigation.classList.toggle('is-open', !isOpen);
+        menuButton.textContent = isOpen ? 'menu' : 'close';
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+          closeMenu();
+          menuButton.focus();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
