@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="assets/site.css">
   <style>
     .entry-heading h3 { color: var(--accent); }
+    .entry-description { list-style: disc outside; padding-left: 1rem; }
+    .entry-description li::marker { color: #000; font-size: .8em; }
+    .entry-description li + li { margin-top: .6rem; }
     @media (max-width: 520px) {
       .entry-heading { flex-direction: column; align-items: flex-start; gap: 4px; }
     }
@@ -44,10 +47,10 @@
               <p class="date">Apr. 2020 – Nov. 2020</p>
             </div>
             <p class="entry-subtitle">ByteDance · Video Cloud Division</p>
-            <div class="entry-description">
-              <p>Explored networking mechanisms for peer-to-peer (P2P) communication and content delivery network (CDN) services in cloud-scale video systems through protocol analysis and experiments.</p>
-              <p>Developed a Go-based hybrid P2P/CDN experimental environment for scalable, modular network testing, which was later adopted in real systems.</p>
-            </div>
+            <ul class="entry-description">
+              <li>Explored networking mechanisms for peer-to-peer (P2P) communication and content delivery network (CDN) services in cloud-scale video systems through protocol analysis and experiments.</li>
+              <li>Developed a Go-based hybrid P2P/CDN experimental environment for scalable, modular network testing, which was later adopted in real systems.</li>
+            </ul>
           </article>
           <article>
             <div class="entry-heading">
@@ -55,10 +58,10 @@
               <time class="date" datetime="2021-07">Jul. 2021</time>
             </div>
             <p class="entry-subtitle">Alibaba Cloud · Traffic Products Division</p>
-            <div class="entry-description">
-              <p>Helped develop edge computing services designed to reduce latency by delivering content from servers closer to users.</p>
-              <p><em>Left to pursue a Ph.D.</em></p>
-            </div>
+            <ul class="entry-description">
+              <li>Helped develop edge computing services designed to reduce latency by delivering content from servers closer to users.</li>
+              <li><em>Left to pursue a Ph.D.</em></li>
+            </ul>
           </article>
         </div>
       </section>
